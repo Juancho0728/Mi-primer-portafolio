@@ -133,3 +133,56 @@ footer {
     font-size: 0.9rem;
     letter-spacing: 1px;
 }
+
+/* HERO VISUAL */
+.hero-visual { flex-shrink: 0; }
+
+.hero-card {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 16px;
+  padding: 1.8rem 2.2rem;
+  min-width: 240px;
+  color: white;
+}
+
+.hc-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: #c7d2fe;
+  margin-bottom: 0.5rem;
+}
+
+.hc-dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.hc-dot.green { background: #39ff14; box-shadow: 0 0 8px #39ff14; }
+.hc-dot.blue { background: #38bdf8; }
+
+.hc-num {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #39ff14;
+  text-shadow: 0 0 20px rgba(57,255,20,0.5);
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+
+.hc-bar {
+  height: 8px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.hc-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #1a3cff, #38bdf8);
+  border-radius: 4px;
+}
